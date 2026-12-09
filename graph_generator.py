@@ -15,7 +15,7 @@ def generate_graph(n,m):
     graph[u].append((v, weight))
   return graph
 if __name__ =="__main__":
-  graph = generate_graphs(5, 8)
+  graph = generate_graph(5, 8)
   for vertex, neighbors in graph.items():
     print(f"{vertex}: {neighbors}")
 
